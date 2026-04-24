@@ -10,6 +10,9 @@ Chat with any YouTube video using Retrieval-Augmented Generation (RAG). Paste a 
 4. On each question, retrieves the most relevant chunks (hybrid search + re-ranking with FlashRank)
 5. Passes the context and conversation history to OpenAI GPT to generate an answer
 
+## DEMO
+<img width="960" height="522" alt="demo_gif" src="https://github.com/user-attachments/assets/1dfb5708-7404-4ed3-a404-40a027ac590b" />
+
 ## Features
 
 - Conversational memory — follow-up questions are understood in context
